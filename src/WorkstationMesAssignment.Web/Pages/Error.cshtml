@@ -1,0 +1,17 @@
+@page
+@model ErrorModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<main class="app-shell">
+    <section class="error-panel">
+        <h1>Something went wrong.</h1>
+        <p>Please restart the demo and try again.</p>
+        @if (Model.ShowRequestId)
+        {
+            <p><strong>Request ID:</strong> @Model.RequestId</p>
+        }
+    </section>
+</main>
+
