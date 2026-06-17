@@ -196,11 +196,11 @@ Cons:
 
 | No | Activity | Start Date | End Date | Effort used |
 |---|---|---|---|---|
-| 1 | Requirement Analysis | 2026-06-16 | 2026-06-16 | 0.25 hours |
-| 2 | Design | 2026-06-16 | 2026-06-16 | 0.25 hours |
-| 3 | Construction | 2026-06-16 | 2026-06-16 | 1.00 hour |
-| 4 | Testing | 2026-06-16 | 2026-06-16 | 0.35 hours |
-| 5 | Documentation / Demo Preparation | 2026-06-16 | 2026-06-16 | 0.15 hours |
+| 1 | Requirement Analysis | 2026-06-12 | 2026-06-12 | 8 hours |
+| 2 | Design | 2026-06-13 | 2026-06-13 | 8 hours |
+| 3 | Construction | 2026-06-14 | 2026-06-14 | 16 hour |
+| 4 | Testing | 2026-06-15 | 2026-06-15 | 4 hours |
+| 5 | Documentation / Demo Preparation | 2026-06-16 | 2026-06-16 | 4 hours |
 
 ## Risks And Issues
 
